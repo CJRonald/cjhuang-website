@@ -17,6 +17,12 @@
   url: https://www.utsouthwestern.edu/
   height: 28px # flat wordmark (5:1) — tuned to match CGMH display width
 
-# Logo wall = CGMH + NYCU (user decision 2026-06-20) + UTSW (user request 2026-09-26, fellowship).
+- name: Children's Health
+  logo: childrens.svg
+  url: https://www.childrens.com/
+  height: 32px # 4:1 wordmark + balloon — ~128px wide, close to CGMH / UTSW
+
+# Logo wall = CGMH + NYCU (user decision 2026-06-20) + UTSW (user request 2026-09-26, fellowship)
+# + Children's Health (user request 2026-12-02, AIM Center host site).
 # Other institutions (TMU/CGU/NYU/SGH/Juntendo) were considered but deemed
 # unsuitable for the wall — do not add without explicit request.
