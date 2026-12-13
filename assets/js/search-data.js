@@ -98,6 +98,9 @@ ninja.data = [{
           section: "News",},{id: "news-joined-ut-southwestern-medical-center-in-dallas-as-a-visiting-senior-researcher-a-research-fellowship-with-mentor-prof-alex-a-kane-at-the-analytical-imaging-and-modeling-aim-center-children-s-health-working-on-ai-for-craniofacial-and-pediatric-plastic-surgery-2026-2027",
           title: 'Joined UT Southwestern Medical Center in Dallas as a Visiting Senior Researcher, a...',
           description: "",
+          section: "News",},{id: "news-mentored-three-residents-who-each-gave-an-oral-presentation-at-the-taiwan-society-of-plastic-surgery-tsps-annual-meeting-in-taipei",
+          title: 'Mentored three residents who each gave an oral presentation at the Taiwan Society...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
